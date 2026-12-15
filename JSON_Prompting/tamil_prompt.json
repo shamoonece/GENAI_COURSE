@@ -1,0 +1,118 @@
+{
+  "Subject": {
+    "description": "A traditional Tamil Hindu ear-piercing ceremony (Kaadhu Kuthu Vizha) for a beautiful two-year-old baby girl, celebrated with the entire extended family",
+    "main_characters": [
+      {
+        "role": "Baby girl",
+        "appearance": "A cute two-year-old Tamil girl wearing a colourful traditional silk pavadai sattai, small gold jewellery and flowers in her hair, seated comfortably on her mother's lap"
+      },
+      {
+        "role": "Father",
+        "appearance": "Wearing a traditional white veshti and elegant shirt, standing proudly beside his daughter"
+      },
+      {
+        "role": "Mother",
+        "appearance": "Wearing a beautiful traditional Kanchipuram silk saree with traditional gold jewellery, lovingly holding her daughter"
+      },
+      {
+        "role": "Grandfather",
+        "appearance": "Wearing a traditional white veshti and white shirt"
+      },
+      {
+        "role": "Grandmother",
+        "appearance": "Wearing a traditional silk saree with traditional gold jewellery"
+      },
+      {
+        "role": "Uncle and aunt",
+        "appearance": "The mother's sister and her husband, dressed in traditional Tamil festive attire"
+      },
+      {
+        "role": "Relatives",
+        "appearance": "A large extended Tamil family including uncles, aunts, cousins and elderly relatives, dressed in colourful silk sarees, white veshti and traditional shirts"
+      }
+    ],
+    "cultural_details": "Authentic Tamil family traditions, traditional gold ornaments, jasmine flowers, cultural values, blessings from elders and joyful family bonding"
+  },
+  "Composition": {
+    "framing": "Wide-angle cinematic family photograph",
+    "perspective": "Eye-level photography capturing the ceremony and the entire family",
+    "foreground": [
+      "The two-year-old baby girl seated on her brothers's (mama's) lap",
+      "A traditional ceremonial arrangement with flowers, fruits, coconuts and a decorated brass plate",
+      "The ear-piercing ceremony taking place respectfully",
+      "Traditional temple decorations and flower garlands"
+    ],
+    "middle_ground": [
+      "Father standing beside the mother and daughter",
+      "Grandparents blessing their granddaughter",
+      "Sister and her husband standing close to the family",
+      "Several relatives gathered around the child, smiling and watching the ceremony"
+    ],
+    "background": [
+      "magnificent modern architectural home in Tamil Nadu",
+      "elegant contemporary design, with a grand entrance, large glass windows, beautiful wooden accents, spacious balconies, and a combination of natural stone and warm exterior lighting",
+      "beautifully maintained green lawn stretches across the front of the house",
+      "The lawn is decorated for a traditional Tamil ear-piercing ceremony, with colourful traditional flower arrangements, fresh jasmine garlands, banana stems, mango-leaf decorations and elegant festive floral installations.",
+      "A beautifully decorated ceremonial seating area is arranged on the lawn, with traditional carpets, brass lamps, flower decorations and a richly adorned ceremonial chair",
+      "surrounding garden features neatly trimmed green hedges, ornamental plants, colourful flowering plants and coconut trees, creating a peaceful and luxurious Tamil Nadu residential atmosphere"
+    ],
+    "arrangement": "The baby girl and his mama (brother of mother) are the central focus, with grandparents, sister, brother-in-law and numerous relatives arranged naturally around them. Ensure everyone is visible in the photograph."
+  },
+  "Action": {
+    "main_event": "The traditional ear-piercing ceremony of a two-year-old Tamil girl",
+    "activities": [
+      "The brother of mother gently holding the daughter during the ceremony",
+      "The father standing beside them with a proud and emotional expression",
+      "The traditional ear-piercing ritual being performed by an experienced ceremony practitioner",
+      "Grandparents blessing the little girl",
+      "Sister and her husband celebrating the special occasion",
+      "Relatives watching, smiling and offering their blessings",
+      "Family members taking photographs and celebrating together"
+    ],
+    "emotion": "Love, happiness, family unity, cultural pride, blessings and togetherness"
+  },
+  "Location": {
+    "setting": "The grand modern house stands prominently in the background, providing a beautiful architectural backdrop to the celebration",
+    "environment": "Magnificent modern architectural house in Tamil Nadu with elegant contemporary design",
+    "Modern_House_details": [
+      "Grand entrance featuring large glass windows, wooden accents and spacious balconies",
+      "Colourful floral decorations with jasmine garlands and traditional flower arrangements",
+      "Banana stems and mango-leaf decorations reflecting Tamil traditions",
+      "Beautifully decorated ceremonial seating area with traditional carpets and brass lamps",
+      "Neatly trimmed hedges, ornamental plants, flowering plants and coconut trees",
+      "Elegant outdoor garden blending modern landscaping with traditional Tamil aesthetics",
+      "Warm natural morning sunlight illuminating the entire property"
+    ],
+    "cultural_authenticity": "A genuine Tamil temple celebration with traditional customs, rituals and family participation"
+  },
+  "Aesthetic": {
+    "visual_style": "Ultra-realistic professional event photography",
+    "lighting": "Warm natural daylight combined with the golden glow of traditional temple lamps",
+    "colour_palette": [
+      "Traditional silk saree colours",
+      "White and cream veshti",
+      "Golden jewellery",
+      "Temple stone brown",
+      "Fresh flower colours"
+    ],
+    "mood": "Joyful, emotional, festive, traditional and heartwarming",
+    "camera": "Professional DSLR, wide-angle lens, sharp focus on the central family",
+    "quality": "8K ultra-high resolution, realistic human faces, natural expressions, detailed traditional clothing and authentic temple architecture",
+    "photography": "Beautifully composed extended-family celebration photograph capturing the entire ceremony"
+  },
+  "Negative_Prompt": [
+    "Modern western clothing",
+    "Jeans and T-shirts",
+    "Modern city background",
+    "Church or mosque architecture",
+    "Cartoon or animated appearance",
+    "Unrealistic facial expressions",
+    "Distorted hands or fingers",
+    "Extra limbs",
+    "Missing family members",
+    "Duplicate people",
+    "Blurred faces",
+    "Artificial-looking jewellery",
+    "Text or watermarks"
+  ]
+}

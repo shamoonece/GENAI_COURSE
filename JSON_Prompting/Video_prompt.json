@@ -1,0 +1,164 @@
+{
+  "Subject": {
+    "description": "A grand chronological visual journey through the history of Tamil Nadu, beginning in the modern day and travelling backwards through time in approximately 50-year intervals until the Mughal era.",
+    "historical_periods": [
+      {
+        "year": "2026",
+        "era": "Modern Tamil Nadu",
+        "description": "Modern Chennai with skyscrapers, IT parks, metro trains, flyovers, electric vehicles, modern shopping malls, busy traffic and people wearing contemporary Indian clothing."
+      },
+      {
+        "year": "1976",
+        "era": "1970s Tamil Nadu",
+        "description": "Tamil Nadu during the 1970s, with MGR-era political atmosphere, Ambassador cars, vintage buses, cinema theatres, traditional shops, bicycles, old Madras streets and people wearing bell-bottom trousers, shirts, sarees and veshti."
+      },
+      {
+        "year": "1926",
+        "era": "British Colonial Madras",
+        "description": "Madras during British rule, with colonial buildings, horse-drawn carriages, early automobiles, British administrative offices, traditional Tamil markets, freedom movement atmosphere and people wearing traditional dhotis and period clothing."
+      },
+      {
+        "year": "1876",
+        "era": "Late 19th Century",
+        "description": "Traditional Tamil towns during British colonial administration, with early railway stations, steam locomotives, bullock carts, tiled houses, temple streets, agricultural markets and traditional village life."
+      },
+      {
+        "year": "1826",
+        "era": "Early Colonial Period",
+        "description": "Tamil Nadu during early British influence, featuring traditional kingdoms and local administration, mud roads, bullock carts, palaces, temple complexes, traditional markets and agrarian communities."
+      },
+      {
+        "year": "1776",
+        "era": "18th Century South India",
+        "description": "Tamil regions during the period of competing South Indian powers and expanding Mughal influence through the Carnatic political sphere, featuring traditional forts, horse-mounted soldiers, local rulers, merchants and village settlements."
+      },
+      {
+        "year": "1726",
+        "era": "Mughal-Era South India",
+        "description": "Tamil Nadu during the late Mughal period, showing the influence of the Nawabs of the Carnatic, traditional fortified towns, horse-mounted cavalry, royal courts, merchants, traders, temple architecture and traditional Tamil village communities."
+      }
+    ],
+    "theme": "The evolution of Tamil civilization, society, architecture, transportation, clothing, governance, trade and everyday life across centuries."
+  },
+  "Composition": {
+    "format": "A monumental vertical historical timeline poster",
+    "orientation": "Portrait 9:16",
+    "perspective": "Wide-angle cinematic historical panorama",
+    "timeline_direction": "Start at the top with 2026 modern Tamil Nadu and progressively travel backwards through each historical period.",
+    "timeline_sections": [
+      {
+        "position": "Top",
+        "period": "2026",
+        "visual": "Modern Chennai skyline, metro trains, IT corridors, flyovers, modern traffic and contemporary lifestyle."
+      },
+      {
+        "position": "Second",
+        "period": "1976",
+        "visual": "Vintage Madras streets, MGR-era political atmosphere, Ambassador cars, old buses, cinema posters and traditional shops."
+      },
+      {
+        "position": "Third",
+        "period": "1926",
+        "visual": "British colonial Madras, heritage buildings, horse carriages, early automobiles and traditional markets."
+      },
+      {
+        "position": "Fourth",
+        "period": "1876",
+        "visual": "Steam trains, bullock carts, traditional tiled houses, temple streets and agricultural communities."
+      },
+      {
+        "position": "Fifth",
+        "period": "1826",
+        "visual": "Colonial-era settlements, traditional palaces, temple architecture, village markets and rural agriculture."
+      },
+      {
+        "position": "Sixth",
+        "period": "1776",
+        "visual": "South Indian forts, royal soldiers, horse cavalry, traditional rulers and historic trading centres."
+      },
+      {
+        "position": "Bottom",
+        "period": "1726",
+        "visual": "Mughal-era Carnatic influence, Nawab courts, fortified settlements, traditional Tamil temples and historic village life."
+      }
+    ],
+    "transitions": "Create seamless transitions between eras, with modern concrete buildings gradually transforming into colonial architecture, traditional tiled houses, ancient stone structures and fortified royal settlements.",
+    "historical_depth": "Each section must clearly communicate a different period through authentic architecture, clothing, transportation, technology and social life."
+  },
+  "Action": {
+    "description": "Show ordinary Tamil people living their everyday lives in each historical period.",
+    "activities": [
+      "2026: People commuting to offices, travelling in metro trains, using smartphones and shopping in modern commercial areas.",
+      "1976: People travelling in vintage buses, riding bicycles, watching cinema, shopping in traditional markets and attending political gatherings.",
+      "1926: People travelling in horse carriages, walking through colonial streets, conducting business and participating in social movements.",
+      "1876: Farmers working in fields, traders selling goods, passengers boarding steam trains and villagers travelling in bullock carts.",
+      "1826: Craftsmen working, farmers cultivating land, merchants trading goods and people visiting temples.",
+      "1776: Soldiers guarding forts, horse-mounted messengers travelling, rulers meeting officials and merchants conducting trade.",
+      "1726: Nawabs holding royal court, cavalry moving through fortified towns, traders exchanging goods and Tamil villagers conducting everyday activities."
+    ],
+    "human_diversity": "Show realistic people from different social backgrounds, occupations, age groups and communities, with clothing and activities appropriate to each era.",
+    "emotion": "Historical curiosity, cultural pride, nostalgia and appreciation of Tamil heritage."
+  },
+  "Location": {
+    "setting": "Different locations across present-day Tamil Nadu, with Chennai, Madurai, Thanjavur, Tiruchirappalli and traditional rural Tamil settlements represented.",
+    "historical_locations": [
+      "2026: Modern Chennai and its IT corridors.",
+      "1976: Old Madras city streets and traditional Tamil towns.",
+      "1926: Colonial Madras and historic administrative districts.",
+      "1876: Railway towns, agricultural villages and temple cities.",
+      "1826: Traditional Tamil settlements and colonial trading centres.",
+      "1776: Historic forts, Carnatic territories and South Indian royal settlements.",
+      "1726: Carnatic region, Nawab-era settlements and traditional Tamil temple towns."
+    ],
+    "environment": "Authentic South Indian landscapes, traditional villages, agricultural fields, rivers, temple complexes, forts and historic urban settlements.",
+    "cultural_identity": "Preserve Tamil language, Tamil architecture, regional traditions, agricultural heritage, temple culture and local ways of life throughout the timeline."
+  },
+  "Aesthetic": {
+    "visual_style": "Ultra-realistic cinematic historical documentary photography",
+    "period_treatment": {
+      "2026": "Vibrant modern photography, bright colours and crisp details.",
+      "1976": "Authentic 1970s film photography with warm vintage colours.",
+      "1926": "Sepia-toned colonial documentary photography.",
+      "1876": "Aged archival photographs with subtle brown tones.",
+      "1826": "Historical oil-painting-inspired realism.",
+      "1776": "Rich earthy colours with traditional historical textures.",
+      "1726": "Royal historical painting aesthetics with realistic Mughal-era and South Indian architectural details."
+    },
+    "lighting": "Natural lighting appropriate to each historical era, transitioning from modern daylight to atmospheric historical lighting.",
+    "colour_palette": [
+      "Modern blue and green",
+      "Vintage brown and sepia",
+      "Earthy terracotta",
+      "Natural agricultural green",
+      "Royal gold",
+      "Traditional stone grey"
+    ],
+    "camera": "Wide-angle cinematic landscape photography with detailed environmental storytelling.",
+    "quality": "8K ultra-high resolution, photorealistic environments, detailed architecture, authentic historical costumes and realistic human figures.",
+    "mood": "Grand, educational, nostalgic, immersive and historically inspiring."
+  },
+  "Negative_Prompt": [
+    "Modern vehicles in historical periods",
+    "Smartphones in historical scenes",
+    "Modern buildings in Mughal-era scenes",
+    "Incorrect historical costumes",
+    "Fantasy castles",
+    "European medieval architecture replacing Tamil architecture",
+    "Unrealistic historical weapons",
+    "Cartoon illustrations",
+    "Distorted human faces",
+    "Duplicate people",
+    "Inconsistent historical environments",
+    "Watermarks",
+    "Unintelligible text",
+    "Incorrect timeline sequence"
+  ],
+  "Historical_Accuracy_Guardrails": [
+    "Use approximately 50-year intervals, with the Mughal-era endpoint clearly identified.",
+    "The Mughal Empire was founded in 1526, so 1726 represents the later Mughal period, not its beginning.",
+    "Mughal imperial power did not directly govern all of Tamil Nadu. Represent the Nawabs of the Carnatic and regional South Indian powers accurately.",
+    "Show British influence and colonial rule in the appropriate historical periods.",
+    "Do not portray Tamil Nadu as having a single continuous political administration across all these centuries.",
+    "Preserve authentic Tamil architecture, regional culture, clothing and everyday life in every period."
+  ]
+}
