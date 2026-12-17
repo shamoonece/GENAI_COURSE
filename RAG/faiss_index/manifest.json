@@ -1,0 +1,12 @@
+{
+    "indexed_files": [
+        "Facebook System Architecture Overview.pdf",
+        "Telegram System Architecture Overview.pdf",
+        "WhatsApp System Architecture Overview.pdf",
+        "Google Play Store System Architecture Overview.pdf"
+    ],
+    "chunk_count": 34,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "chunk_size": 1000,
+    "chunk_overlap": 200
+}

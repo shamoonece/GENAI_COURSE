@@ -56,3 +56,14 @@ coverage.xml
 # OS files
 .DS_Store
 Thumbs.db
+download_model.py
+models/qwen2.5-0.5b/.gitattributes
+models/qwen2.5-0.5b/config.json
+models/qwen2.5-0.5b/generation_config.json
+models/qwen2.5-0.5b/LICENSE
+models/qwen2.5-0.5b/merges.txt
+models/qwen2.5-0.5b/model.safetensors
+models/qwen2.5-0.5b/README.md
+models/qwen2.5-0.5b/tokenizer.json
+models/qwen2.5-0.5b/tokenizer_config.json
+models/qwen2.5-0.5b/vocab.json
