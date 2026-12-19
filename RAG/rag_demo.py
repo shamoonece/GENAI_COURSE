@@ -14,7 +14,7 @@ print("OpenAI key loaded:", bool(os.getenv("OPENAI_API_KEY")))
 print("Project:", os.getenv("LANGSMITH_PROJECT"))
 
 #Question to answer
-question = "What does Customer support bots use to answer questions from a company's help documents?"
+question = "Wnhat does the word Large refers to?"
 
 #Loading the text file
 document_path = Path(__file__).resolve().with_name("llm_document.txt")
