@@ -1,0 +1,555 @@
+Link No: 1
+Name   : Screen Reader Access
+Href   : screenreader.php
+URL    : https://www.tn.gov.in/screenreader.php
+================================================================================
+Link No: 2
+Name   : W3C
+Href   : https://www.w3.org/
+URL    : https://www.w3.org/
+================================================================================
+Link No: 3
+Name   : தமிழ்த்தாய் வாழ்த்து
+Href   : sites/default/new_images/tamilthaivazhthusong.pdf
+URL    : https://www.tn.gov.in/sites/default/new_images/tamilthaivazhthusong.pdf
+================================================================================
+Link No: 4
+Name   : Skip To Main Content
+Href   : #main
+URL    : https://www.tn.gov.in/scheme_list.php?dep_id=Mg==#main
+================================================================================
+Link No: 5
+Name   : 
+Href   : kyg_template_tn/index.php
+URL    : https://www.tn.gov.in/kyg_template_tn/index.php
+================================================================================
+Link No: 6
+Name   : தமிழ்நாடு அரசு Government of Tamil Nadu
+Href   : index.php
+URL    : https://www.tn.gov.in/index.php
+================================================================================
+Link No: 7
+Name   : Home
+Href   : index.php
+URL    : https://www.tn.gov.in/index.php
+================================================================================
+Link No: 8
+Name   : Government
+Href   : #
+URL    : https://www.tn.gov.in/scheme_list.php?dep_id=Mg==
+================================================================================
+Link No: 9
+Name   : Governor / Chief Minister / Chief Justice
+Href   : governor.php
+URL    : https://www.tn.gov.in/governor.php
+================================================================================
+Link No: 10
+Name   : Council of Ministers
+Href   : minister_list.php
+URL    : https://www.tn.gov.in/minister_list.php
+================================================================================
+Link No: 11
+Name   : MLA profile
+Href   : https://assembly.tn.gov.in/17thassembly_members.php
+URL    : https://assembly.tn.gov.in/17thassembly_members.php
+================================================================================
+Link No: 12
+Name   : State Profile
+Href   : about_tn.php
+URL    : https://www.tn.gov.in/about_tn.php
+================================================================================
+Link No: 13
+Name   : Departments
+Href   : department_list.php
+URL    : https://www.tn.gov.in/department_list.php
+================================================================================
+Link No: 14
+Name   : Districts
+Href   : #
+URL    : https://www.tn.gov.in/scheme_list.php?dep_id=Mg==
+================================================================================
+Link No: 15
+Name   : Districts
+Href   : district_list.php
+URL    : https://www.tn.gov.in/district_list.php
+================================================================================
+Link No: 16
+Name   : Documents
+Href   : #
+URL    : https://www.tn.gov.in/scheme_list.php?dep_id=Mg==
+================================================================================
+Link No: 17
+Name   : G.Os
+Href   : godept_list.php
+URL    : https://www.tn.gov.in/godept_list.php
+================================================================================
+Link No: 18
+Name   : Policy notes / Performance Budget / Citizen Charter
+Href   : document_dept_list.php?cate_name=YWxs
+URL    : https://www.tn.gov.in/document_dept_list.php?cate_name=YWxs
+================================================================================
+Link No: 19
+Name   : Rules & Regulations
+Href   : rules.php
+URL    : https://www.tn.gov.in/rules.php
+================================================================================
+Link No: 20
+Name   : Circulars & notifications
+Href   : circular_notifications_dept_list.php
+URL    : https://www.tn.gov.in/circular_notifications_dept_list.php
+================================================================================
+Link No: 21
+Name   : Announcements
+Href   : anndept_list.php
+URL    : https://www.tn.gov.in/anndept_list.php
+================================================================================
+Link No: 22
+Name   : Acts
+Href   : act_ordinances.php
+URL    : https://www.tn.gov.in/act_ordinances.php
+================================================================================
+Link No: 23
+Name   : Services
+Href   : #
+URL    : https://www.tn.gov.in/scheme_list.php?dep_id=Mg==
+================================================================================
+Link No: 24
+Name   : Online Services
+Href   : services.php
+URL    : https://www.tn.gov.in/services.php
+================================================================================
+Link No: 25
+Name   : Contact Directory
+Href   : contact_directory.php
+URL    : https://www.tn.gov.in/contact_directory.php
+================================================================================
+Link No: 26
+Name   : Job Opportunity
+Href   : job_opportunity.php
+URL    : https://www.tn.gov.in/job_opportunity.php
+================================================================================
+Link No: 27
+Name   : Important Websites
+Href   : impweb_view.php?dep_id=QWxs
+URL    : https://www.tn.gov.in/impweb_view.php?dep_id=QWxs
+================================================================================
+Link No: 28
+Name   : Census
+Href   : https://tn.census.gov.in/
+URL    : https://tn.census.gov.in/
+================================================================================
+Link No: 29
+Name   : Statistics
+Href   : https://www.tn.gov.in/deptst/
+URL    : https://www.tn.gov.in/deptst/
+================================================================================
+Link No: 30
+Name   : Employment Details
+Href   : employment.php
+URL    : https://www.tn.gov.in/employment.php
+================================================================================
+Link No: 31
+Name   : Grievances
+Href   : grievances.php
+URL    : https://www.tn.gov.in/grievances.php
+================================================================================
+Link No: 32
+Name   : Forms
+Href   : formdept_list.php
+URL    : https://www.tn.gov.in/formdept_list.php
+================================================================================
+Link No: 33
+Name   : RTI Contacts
+Href   : https://www.tn.gov.in/rti/
+URL    : https://www.tn.gov.in/rti/
+================================================================================
+Link No: 34
+Name   : Mobile App Directory
+Href   : mobileappform.php
+URL    : https://www.tn.gov.in/mobileappform.php
+================================================================================
+Link No: 35
+Name   : Schemes
+Href   : #
+URL    : https://www.tn.gov.in/scheme_list.php?dep_id=Mg==
+================================================================================
+Link No: 36
+Name   : Schemes
+Href   : schemes.php
+URL    : https://www.tn.gov.in/schemes.php
+================================================================================
+Link No: 37
+Name   : News & Events
+Href   : #
+URL    : https://www.tn.gov.in/scheme_list.php?dep_id=Mg==
+================================================================================
+Link No: 38
+Name   : Press Releases
+Href   : press_release.php
+URL    : https://www.tn.gov.in/press_release.php
+================================================================================
+Link No: 39
+Name   : Publications
+Href   : https://www.tamildigitallibrary.in/
+URL    : https://www.tamildigitallibrary.in/
+================================================================================
+Link No: 40
+Name   : Photo Gallery
+Href   : https://dipr.tn.gov.in/photo-gallery.html
+URL    : https://dipr.tn.gov.in/photo-gallery.html
+================================================================================
+Link No: 41
+Name   : Video Gallery
+Href   : https://dipr.tn.gov.in/video-gallery.html
+URL    : https://dipr.tn.gov.in/video-gallery.html
+================================================================================
+Link No: 42
+Name   : Interact with Govt
+Href   : #
+URL    : https://www.tn.gov.in/scheme_list.php?dep_id=Mg==
+================================================================================
+Link No: 43
+Name   : Polls
+Href   : poll.php
+URL    : https://www.tn.gov.in/poll.php
+================================================================================
+Link No: 44
+Name   : Discussion Forum
+Href   : discuss.php
+URL    : https://www.tn.gov.in/discuss.php
+================================================================================
+Link No: 45
+Name   : Others
+Href   : #
+URL    : https://www.tn.gov.in/scheme_list.php?dep_id=Mg==
+================================================================================
+Link No: 46
+Name   : What's New
+Href   : whatsnew.php?year=MjAyNg==
+URL    : https://www.tn.gov.in/whatsnew.php?year=MjAyNg==
+================================================================================
+Link No: 47
+Name   : Help line Numbers
+Href   : help_desk.php
+URL    : https://www.tn.gov.in/help_desk.php
+================================================================================
+Link No: 48
+Name   : Holidays
+Href   : holiday.php
+URL    : https://www.tn.gov.in/holiday.php
+================================================================================
+Link No: 49
+Name   : Sitemap
+Href   : sitemap.php
+URL    : https://www.tn.gov.in/sitemap.php
+================================================================================
+Link No: 50
+Name   : Feedback
+Href   : feedback.php
+URL    : https://www.tn.gov.in/feedback.php
+================================================================================
+Link No: 51
+Name   : CSC Login
+Href   : https://edistricts.tn.gov.in:8443/certificates_csc/
+URL    : https://edistricts.tn.gov.in:8443/certificates_csc/
+================================================================================
+Link No: 52
+Name   : What's New
+Href   : whatsnew.php?year=MjAyNg==
+URL    : https://www.tn.gov.in/whatsnew.php?year=MjAyNg==
+================================================================================
+Link No: 53
+Name   : 
+Href   : schemes.php
+URL    : https://www.tn.gov.in/schemes.php
+================================================================================
+Link No: 54
+Name   : 
+Href   : index.php
+URL    : https://www.tn.gov.in/index.php
+================================================================================
+Link No: 55
+Name   : Training to Farmers
+Href   : scheme_details.php?id=MTU2Ng==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==
+================================================================================
+Link No: 56
+Name   : Production of Foundation and Certified Seeds
+Href   : scheme_details.php?id=ODAz
+URL    : https://www.tn.gov.in/scheme_details.php?id=ODAz
+================================================================================
+Link No: 57
+Name   : Distribution of Nuclear Poly Hedrosis Virus
+Href   : scheme_details.php?id=MTI4MA==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTI4MA==
+================================================================================
+Link No: 58
+Name   : Distribution of Rhizobium Packets - Oilseeds
+Href   : scheme_details.php?id=MTQ1MQ==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==
+================================================================================
+Link No: 59
+Name   : Livelihood activities for asset less persons-2012
+Href   : scheme_details.php?id=NDQw
+URL    : https://www.tn.gov.in/scheme_details.php?id=NDQw
+================================================================================
+Link No: 60
+Name   : Infrastructure subsidy for Privately Developed Industrial Estates.
+Href   : scheme_details.php?id=MTY4
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTY4
+================================================================================
+Link No: 61
+Name   : Production of Foundation Seeds
+Href   : scheme_details.php?id=MTQ1Mg==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==
+================================================================================
+Link No: 62
+Name   : Distribution of Gypsum
+Href   : scheme_details.php?id=MTQ5MQ==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==
+================================================================================
+Link No: 63
+Name   : Distribution of manually operated Plant Protection Equipment
+Href   : scheme_details.php?id=MTQzNw==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTQzNw==
+================================================================================
+Link No: 64
+Name   : Pipes carrying water from source to field - Pulses ISPOM
+Href   : scheme_details.php?id=MTMxNA==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTMxNA==
+================================================================================
+Link No: 65
+Name   : Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.
+Href   : scheme_details.php?id=Mjg=
+URL    : https://www.tn.gov.in/scheme_details.php?id=Mjg=
+================================================================================
+Link No: 66
+Name   : Distribution of Rhizobium
+Href   : scheme_details.php?id=OTE2
+URL    : https://www.tn.gov.in/scheme_details.php?id=OTE2
+================================================================================
+Link No: 67
+Name   : Distribution of Soil  Health card
+Href   : scheme_details.php?id=MTQzOA==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTQzOA==
+================================================================================
+Link No: 68
+Name   : Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises
+Href   : scheme_details.php?id=Nw==
+URL    : https://www.tn.gov.in/scheme_details.php?id=Nw==
+================================================================================
+Link No: 69
+Name   : Training of Farmers on Pulses Production Technologies
+Href   : scheme_details.php?id=MTA1OQ==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==
+================================================================================
+Link No: 70
+Name   : Distribution of Certified seeds - Oil Seeds
+Href   : scheme_details.php?id=OTIw
+URL    : https://www.tn.gov.in/scheme_details.php?id=OTIw
+================================================================================
+Link No: 71
+Name   : Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)
+Href   : scheme_details.php?id=MTQxMg==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTQxMg==
+================================================================================
+Link No: 72
+Name   : Quality Paddy seed Distribution
+Href   : scheme_details.php?id=MTQwMQ==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTQwMQ==
+================================================================================
+Link No: 73
+Name   : Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates
+Href   : scheme_details.php?id=MTY3
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTY3
+================================================================================
+Link No: 74
+Name   : Organizing Block  Demonstration through  Department and also  through TNAU
+Href   : scheme_details.php?id=MTE0Mw==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==
+================================================================================
+Link No: 75
+Name   : Generator subsidy
+Href   : scheme_details.php?id=MTU=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTU=
+================================================================================
+Link No: 76
+Name   : Production of Certified Seeds
+Href   : scheme_details.php?id=MTQyMQ==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==
+================================================================================
+Link No: 77
+Name   : Organizing Block demonstration on Polythene mulch Technology in Groundnut
+Href   : scheme_details.php?id=MTUwMg==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTUwMg==
+================================================================================
+Link No: 78
+Name   : Special capital subsidy for thrust sector enterprises
+Href   : scheme_details.php?id=MTQ=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTQ=
+================================================================================
+Link No: 79
+Name   : Distribution of Minikits  at free of cost
+Href   : scheme_details.php?id=ODIy
+URL    : https://www.tn.gov.in/scheme_details.php?id=ODIy
+================================================================================
+Link No: 80
+Name   : Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates
+Href   : scheme_details.php?id=Mg==
+URL    : https://www.tn.gov.in/scheme_details.php?id=Mg==
+================================================================================
+Link No: 81
+Name   : Unemployed Youth Employment Generation Programme (UYEGP)
+Href   : scheme_details.php?id=MzM=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MzM=
+================================================================================
+Link No: 82
+Name   : Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton
+Href   : scheme_details.php?id=MTM5OQ==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTM5OQ==
+================================================================================
+Link No: 83
+Name   : Price Preference for Micro and Small Enterprises in Government purchases
+Href   : scheme_details.php?id=MjE=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MjE=
+================================================================================
+Link No: 84
+Name   : Farmers Training
+Href   : scheme_details.php?id=MTA0NA==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTA0NA==
+================================================================================
+Link No: 85
+Name   : Farm Production System and micro enterprises - Sponsored By State Govt
+Href   : scheme_details.php?id=MTE3
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTE3
+================================================================================
+Link No: 86
+Name   : Waiver of Earnest Money Deposit for participation in Tenders
+Href   : scheme_details.php?id=MjQ=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MjQ=
+================================================================================
+Link No: 87
+Name   : Distribution of Certified  Seeds of maize
+Href   : scheme_details.php?id=MTQyMw==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTQyMw==
+================================================================================
+Link No: 88
+Name   : Subsidy on the cost of Patent Registration in India or abroad
+Href   : scheme_details.php?id=MjU=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MjU=
+================================================================================
+Link No: 89
+Name   : Organizing Block Demonstration
+Href   : scheme_details.php?id=MTIyOA==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTIyOA==
+================================================================================
+Link No: 90
+Name   : Reservation for Micro Enterprises in TANSIDCO Industrial Estates
+Href   : scheme_details.php?id=MTY2
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTY2
+================================================================================
+Link No: 91
+Name   : Reimbursement of hall rent for conducting exhibition by MSME Association
+Href   : scheme_details.php?id=MjY=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MjY=
+================================================================================
+Link No: 92
+Name   : Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)
+Href   : scheme_details.php?id=MTc=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTc=
+================================================================================
+Link No: 93
+Name   : Low Tension power tariff subsidy
+Href   : scheme_details.php?id=MTM=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTM=
+================================================================================
+Link No: 94
+Name   : Subsidy on the cost of Trade Mark Registration in India or abroad
+Href   : scheme_details.php?id=Mjc=
+URL    : https://www.tn.gov.in/scheme_details.php?id=Mjc=
+================================================================================
+Link No: 95
+Name   : Farmers Interest Group  (FIG)
+Href   : scheme_details.php?id=MTA5Mw==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==
+================================================================================
+Link No: 96
+Name   : Pipes carrying water  from source to field
+Href   : scheme_details.php?id=MTU2OQ==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==
+================================================================================
+Link No: 97
+Name   : Term loan obtained for Technology upgradation / modernisation schemes
+Href   : scheme_details.php?id=MTY=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTY=
+================================================================================
+Link No: 98
+Name   : Livelihood activities for asset less persons - Sponsored By State Govt
+Href   : scheme_details.php?id=MTE4
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTE4
+================================================================================
+Link No: 99
+Name   : Skill Development Training Schemes and Skill Upgradation Training Schemes
+Href   : scheme_details.php?id=MzE=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MzE=
+================================================================================
+Link No: 100
+Name   : Micro Nutrient spray
+Href   : scheme_details.php?id=MTI1NA==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTI1NA==
+================================================================================
+Link No: 101
+Name   : Term loan obtained under Credit Guarantee Fund Trust Scheme
+Href   : scheme_details.php?id=MTk=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTk=
+================================================================================
+Link No: 102
+Name   : Visit of Contract Farming  farmers to the Research  Stations in Karnataka
+Href   : scheme_details.php?id=ODk5
+URL    : https://www.tn.gov.in/scheme_details.php?id=ODk5
+================================================================================
+Link No: 103
+Name   : Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium
+Href   : scheme_details.php?id=MTg=
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTg=
+================================================================================
+Link No: 104
+Name   : Integrated Pest  Management Demonstration  cum Training
+Href   : scheme_details.php?id=MTQ2MQ==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==
+================================================================================
+Link No: 105
+Name   : Stamp duty exemption on mortgaged and pledged documents
+Href   : scheme_details.php?id=OA==
+URL    : https://www.tn.gov.in/scheme_details.php?id=OA==
+================================================================================
+Link No: 106
+Name   : Distribution of Gypsum - Oil Seeds
+Href   : scheme_details.php?id=MTU0NA==
+URL    : https://www.tn.gov.in/scheme_details.php?id=MTU0NA==
+================================================================================
+Link No: 107
+Name   : Production of Certified  Seeds of Maize
+Href   : scheme_details.php?id=OTAw
+URL    : https://www.tn.gov.in/scheme_details.php?id=OTAw
+================================================================================
+Link No: 108
+Name   : Disclaimer
+Href   : disclaimer.php
+URL    : https://www.tn.gov.in/disclaimer.php
+================================================================================
+Link No: 109
+Name   : Privacy and Copyright policy
+Href   : privacy.php
+URL    : https://www.tn.gov.in/privacy.php
+================================================================================
+Link No: 110
+Name   : Terms of Use
+Href   : termsofuse.php
+URL    : https://www.tn.gov.in/termsofuse.php
+================================================================================
+Link No: 111
+Name   : FAQ
+Href   : faq.php
+URL    : https://www.tn.gov.in/faq.php
+================================================================================
