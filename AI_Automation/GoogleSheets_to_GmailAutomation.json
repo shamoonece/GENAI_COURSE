@@ -1,0 +1,136 @@
+{
+  "name": "GoogleSheets_to_GmailAutomation",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -416,
+        -16
+      ],
+      "id": "727152de-339a-4e1e-9774-cd9c6e692db6",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1uawpbgisFeSaUqtSo3cs_iDjHsAlllaJVMIZkZrhkkc",
+          "mode": "list",
+          "cachedResultName": "Project_Status_Report",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1uawpbgisFeSaUqtSo3cs_iDjHsAlllaJVMIZkZrhkkc/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Projects",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1uawpbgisFeSaUqtSo3cs_iDjHsAlllaJVMIZkZrhkkc/edit#gid=0"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -192,
+        -16
+      ],
+      "id": "a55d5cf8-4fc0-473a-919b-c5078f270bc3",
+      "name": "Get row(s) in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "hsjvizBz5LdhbC00",
+          "name": "googleshamooncred"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "\n // Step 1: Retrieve all records from Google Sheets\nconst projects = $input.all().map(item => item.json);\n\n// Step 2: Calculate project summary\nconst total = projects.length;\n\nconst completed = projects.filter(\n  p => p.Status === \"Completed\"\n).length;\n\nconst inProgress = projects.filter(\n  p => p.Status === \"In Progress\"\n).length;\n\nconst notStarted = projects.filter(\n  p => p.Status === \"Not Started\"\n).length;\n\n// Step 3: Convert decimal values into percentages\nfunction formatPercentage(value) {\n  if (value === null || value === undefined || value === \"\") {\n    return \"N/A\";\n  }\n\n  if (String(value).includes(\"%\")) {\n    return String(value);\n  }\n\n  const number = Number(value);\n\n  return Number.isFinite(number)\n    ? Math.round(number * 100) + \"%\"\n    : \"N/A\";\n}\n\n// Escape spreadsheet values for safe HTML rendering\nfunction escapeHtml(value) {\n  return String(value ?? \"\")\n    .replace(/&/g, \"&amp;\")\n    .replace(/</g, \"&lt;\")\n    .replace(/>/g, \"&gt;\")\n    .replace(/\"/g, \"&quot;\")\n    .replace(/'/g, \"&#39;\");\n}\n\n// Step 4: Generate email subject\nconst subject = `Project Status Report - ${total} Projects`;\n\n// Step 5: Generate HTML table rows\nconst rows = projects.map(p => `\n  <tr>\n    <td>${escapeHtml(p.Project_ID)}</td>\n    <td>${escapeHtml(p.Project_Name)}</td>\n    <td>${escapeHtml(p.Owner)}</td>\n    <td>${escapeHtml(p.Status)}</td>\n    <td>${escapeHtml(formatPercentage(p.Completion))}</td>\n    <td>${escapeHtml(p.Remarks)}</td>\n  </tr>\n`).join(\"\");\n\n// Step 6: Generate formatted email body\nconst body = `\n<html>\n<body style=\"font-family:Arial,sans-serif;color:#333;\">\n\n  <h2 style=\"color:#1a5276;\">\n    Project Status Report\n  </h2>\n\n  <p>Dear Team,</p>\n\n  <p>Please find below the latest project status report.</p>\n\n  <h3>Project Summary</h3>\n\n  <ul>\n    <li><b>Total Projects:</b> ${total}</li>\n    <li><b>Completed:</b> ${completed}</li>\n    <li><b>In Progress:</b> ${inProgress}</li>\n    <li><b>Not Started:</b> ${notStarted}</li>\n  </ul>\n\n  <h3>Detailed Project Status</h3>\n\n  <table border=\"1\" cellpadding=\"8\" cellspacing=\"0\"\n         style=\"border-collapse:collapse;width:100%;\">\n    <thead>\n      <tr style=\"background-color:#1a5276;color:white;\">\n        <th>Project ID</th>\n        <th>Project Name</th>\n        <th>Owner</th>\n        <th>Status</th>\n        <th>Completion</th>\n        <th>Remarks</th>\n      </tr>\n    </thead>\n    <tbody>\n      ${rows}\n    </tbody>\n  </table>\n\n  <p>Kindly review the above project updates.</p>\n\n  <p>Regards,<br>\n  <b>Automated Project Reporting System</b></p>\n\n  <p style=\"color:gray;font-size:12px;\">\n    This is an automatically generated email using n8n.\n  </p>\n\n</body>\n</html>\n`;\n\n// Step 7: Return a single email object\nreturn [\n  {\n    json: {\n      subject: subject,\n      body: body,\n      totalProjects: total,\n      completed: completed,\n      inProgress: inProgress,\n      notStarted: notStarted\n    }\n  }\n];\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        32,
+        -16
+      ],
+      "id": "716851af-eb4d-417b-92a8-38fcbf7d9a77",
+      "name": "Format Email"
+    },
+    {
+      "parameters": {
+        "sendTo": "shamoonece@gmail.com",
+        "subject": "={{ $json.subject }}",
+        "message": "={{ $json.body }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.3,
+      "position": [
+        256,
+        -16
+      ],
+      "id": "437ed507-f9ba-49a0-b419-9979576aefba",
+      "name": "Send Project Report",
+      "webhookId": "3d07f008-1918-4091-8fa2-03fcbf1ef9b2",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "ER1f4JhP6JhlNKcy",
+          "name": "Gmail account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Get row(s) in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get row(s) in sheet": {
+      "main": [
+        [
+          {
+            "node": "Format Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Email": {
+      "main": [
+        [
+          {
+            "node": "Send Project Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "1ef627f0-1751-4615-8041-5bce55db2214",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "ec7244d4363d785a04e1bfd7b44c808b02d65334fbd2553f0e02dd9268b6894b"
+  },
+  "nodeGroups": [],
+  "id": "SJo7EofK50EsxPqL",
+  "tags": []
+}
