@@ -1,0 +1,196 @@
+{
+  "dataset": "TN_AGRI_HYBRID_RAG",
+  "source_sha256": "1d7bfa992f4c8593971878447dfd5146326bb0a8b891c2de3ec74a54a0289a76",
+  "schemes": 21,
+  "nodes": 151,
+  "relationships": 142,
+  "model_facts": 144,
+  "accepted": 143,
+  "rejected": 1,
+  "schemes_without_facts": [],
+  "node_types": {
+    "Scheme": 21,
+    "Subsidy": 34,
+    "Eligibility": 19,
+    "Official": 24,
+    "Location": 9,
+    "Benefit": 18,
+    "Equipment": 13,
+    "Crop": 5,
+    "Department": 7,
+    "Government": 1
+  },
+  "relationship_types": {
+    "PROVIDES_SUBSIDY": 34,
+    "HAS_ELIGIBILITY": 19,
+    "CONTACT_OFFICIAL": 31,
+    "AVAILABLE_IN": 9,
+    "PROVIDES_BENEFIT": 18,
+    "SUPPORTS_EQUIPMENT": 13,
+    "SUPPORTS_CROP": 5,
+    "IMPLEMENTED_BY": 7,
+    "SPONSORED_BY": 2,
+    "HAS_SUBSCHEME": 4
+  },
+  "diagnostics": [
+    {
+      "segment_id": "GRAPH_SEG_001",
+      "scheme": "Seed Multiplication Scheme of Paddy",
+      "model_facts": 7,
+      "accepted": 7,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_002",
+      "scheme": "Cereals Development Programme - Paddy",
+      "model_facts": 8,
+      "accepted": 8,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_003",
+      "scheme": "Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM)",
+      "model_facts": 8,
+      "accepted": 8,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_004",
+      "scheme": "Seed Village Scheme",
+      "model_facts": 9,
+      "accepted": 9,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_005",
+      "scheme": "National Food Security Mission Rice",
+      "model_facts": 15,
+      "accepted": 15,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_006",
+      "scheme": "Agricultural Mechanisation Programme",
+      "model_facts": 7,
+      "accepted": 7,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_007",
+      "scheme": "Land Development Scheme Area of Operation",
+      "model_facts": 11,
+      "accepted": 11,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_008",
+      "scheme": "National Agriculture Development Programme (NADP)",
+      "model_facts": 5,
+      "accepted": 5,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_009",
+      "scheme": "Rain Water Harvesting and Runoff Management Programme and NABARD assisted Rain Water Harvesting Programme",
+      "model_facts": 5,
+      "accepted": 5,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_010",
+      "scheme": "Replacement of Old Pumpsets with New Pumpsets",
+      "model_facts": 11,
+      "accepted": 11,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_011",
+      "scheme": "Promoting SRI through Demonstrations",
+      "model_facts": 4,
+      "accepted": 4,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_012",
+      "scheme": "Distribution of Conoweeder and Marker to Women Self Help Groups",
+      "model_facts": 4,
+      "accepted": 3,
+      "rejected": [
+        {
+          "fact": {
+            "relationship": "HAS_ELIGIBILITY",
+            "name": "Women Self Help Groups",
+            "detail": "Distribution of Conoweeder and Marker to 3000 Women Self Help Groups",
+            "evidence_line_ids": [
+              "L0146"
+            ]
+          },
+          "reason": "heading alone is not sufficient evidence"
+        }
+      ]
+    },
+    {
+      "segment_id": "GRAPH_SEG_013",
+      "scheme": "Institutional Credit Facilities",
+      "model_facts": 5,
+      "accepted": 5,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_014",
+      "scheme": "Crop Loan",
+      "model_facts": 2,
+      "accepted": 2,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_015",
+      "scheme": "Produce Marketing Loan",
+      "model_facts": 3,
+      "accepted": 3,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_016",
+      "scheme": "Kisan Credit Card Scheme (KCCS)",
+      "model_facts": 6,
+      "accepted": 6,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_017",
+      "scheme": "Agricultural Term Loan",
+      "model_facts": 2,
+      "accepted": 2,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_018",
+      "scheme": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "model_facts": 11,
+      "accepted": 11,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_019",
+      "scheme": "Minikit Programme for Rice",
+      "model_facts": 6,
+      "accepted": 6,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_020",
+      "scheme": "Minimum Support Price Scheme",
+      "model_facts": 8,
+      "accepted": 8,
+      "rejected": []
+    },
+    {
+      "segment_id": "GRAPH_SEG_021",
+      "scheme": "National Agricultural Insurance Scheme (NAIS)",
+      "model_facts": 7,
+      "accepted": 7,
+      "rejected": []
+    }
+  ]
+}
