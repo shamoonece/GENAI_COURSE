@@ -11,16 +11,16 @@
       "type": "n8n-nodes-base.telegramTrigger",
       "typeVersion": 1.2,
       "position": [
-        -720,
-        -144
+        0,
+        240
       ],
-      "id": "4a4cdc97-5d96-4e69-b04c-814739b05e7e",
+      "id": "0e3ca311-e1ef-4f22-b438-42c13dffed47",
       "name": "Telegram Trigger",
-      "webhookId": "e0871537-5dea-420d-b3a7-c25432142ca3",
+      "webhookId": "e63fb158-c9e8-464d-8a89-41caaec4d36a",
       "credentials": {
         "telegramApi": {
-          "id": "2l7D5bYLEoxzuzfB",
-          "name": "AI Eagles Demo"
+          "id": "HejMt2YBO3KE0qA6",
+          "name": "shamoonaibot"
         }
       }
     },
@@ -35,10 +35,10 @@
       "type": "@n8n/n8n-nodes-langchain.agent",
       "typeVersion": 2,
       "position": [
-        320,
-        -160
+        1040,
+        224
       ],
-      "id": "72ae3d96-17c6-46cd-b959-aedc267edbe4",
+      "id": "350e8529-e371-421f-a9af-7f0667620c6a",
       "name": "AI Agent"
     },
     {
@@ -46,22 +46,24 @@
         "model": {
           "__rl": true,
           "mode": "list",
-          "value": "gpt-4o-mini"
+          "value": "gpt-4o-mini",
+          "cachedResultName": "gpt-4o-mini",
+          "cachedResultUrl": ""
         },
         "options": {}
       },
       "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
       "typeVersion": 1.2,
       "position": [
-        16,
-        112
+        672,
+        512
       ],
-      "id": "dda76334-8bd9-4205-ad9d-280794d2e9dc",
+      "id": "a89a8fe1-d258-42fd-9fad-f02cf60ce5c3",
       "name": "OpenAI Chat Model",
       "credentials": {
         "openAiApi": {
-          "id": "Cra3RiQ7Ncl1CQkh",
-          "name": "manoj_ai_dude"
+          "id": "ASZC6u4jGf8nXpqm",
+          "name": "OpenAI account"
         }
       }
     },
@@ -73,10 +75,10 @@
       "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
       "typeVersion": 1.3,
       "position": [
-        192,
-        112
+        912,
+        496
       ],
-      "id": "8655fe29-8db7-4c70-8ae3-a812b3819892",
+      "id": "82fe5ca9-4d0a-4f4b-9f42-67d47116794c",
       "name": "Simple Memory"
     },
     {
@@ -90,35 +92,16 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        720,
-        -368
+        1440,
+        16
       ],
-      "id": "b5cb15f8-113d-4922-a381-fcddbbb83ec7",
+      "id": "20d31352-9c91-4476-aa63-2f9901f55195",
       "name": "Telegram",
-      "webhookId": "6b823d36-72e9-4c7b-b57c-d8b376f2230d",
+      "webhookId": "ebd8f1db-5bd5-4a5c-9aa6-80321b3efa50",
       "credentials": {
         "telegramApi": {
-          "id": "2l7D5bYLEoxzuzfB",
-          "name": "AI Eagles Demo"
-        }
-      }
-    },
-    {
-      "parameters": {
-        "options": {}
-      },
-      "type": "@n8n/n8n-nodes-langchain.toolSerpApi",
-      "typeVersion": 1,
-      "position": [
-        336,
-        112
-      ],
-      "id": "b2e411b8-e496-4990-adec-a83b65257ee9",
-      "name": "SerpAPI",
-      "credentials": {
-        "serpApi": {
-          "id": "aTwlVGiiprBB2EuY",
-          "name": "SerpAPI account"
+          "id": "HejMt2YBO3KE0qA6",
+          "name": "shamoonaibot"
         }
       }
     },
@@ -134,16 +117,16 @@
       "type": "n8n-nodes-base.gmailTool",
       "typeVersion": 2.1,
       "position": [
-        480,
-        128
+        1200,
+        512
       ],
-      "id": "40909d4d-9c7e-4c9f-bc60-0b74be4457e2",
+      "id": "de6e0b35-9ac6-46e0-9fee-80d6dcb82430",
       "name": "Gmail",
-      "webhookId": "05e3173b-ad23-4090-93ef-53d5359eac65",
+      "webhookId": "157c8978-c985-41b2-9811-0406e459d8e0",
       "credentials": {
         "gmailOAuth2": {
-          "id": "I2fdnjw9Tzr7Wybh",
-          "name": "the_ai_dude_mail"
+          "id": "ER1f4JhP6JhlNKcy",
+          "name": "Gmail account"
         }
       }
     },
@@ -152,10 +135,10 @@
       "type": "@n8n/n8n-nodes-langchain.toolCalculator",
       "typeVersion": 1,
       "position": [
-        592,
-        112
+        1344,
+        528
       ],
-      "id": "7c25fa52-8897-41a8-9357-01ad854b81f6",
+      "id": "c60f2d09-0501-49cc-b785-b0600a4f1dcd",
       "name": "Calculator"
     },
     {
@@ -219,10 +202,10 @@
       "type": "n8n-nodes-base.switch",
       "typeVersion": 3.2,
       "position": [
-        -496,
-        -144
+        224,
+        240
       ],
-      "id": "55e56a53-8fa5-415a-9fed-698f98a08172",
+      "id": "aaee43f4-b864-4034-a9f0-cb505eee5e59",
       "name": "Switch"
     },
     {
@@ -242,10 +225,10 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
-        -160,
-        -64
+        560,
+        320
       ],
-      "id": "ee49337e-4b36-46e5-b2f4-7b4ea21e65b7",
+      "id": "5a93c9ca-c935-464d-821c-aba5df7b98eb",
       "name": "Input_var"
     },
     {
@@ -257,16 +240,16 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        -320,
-        -320
+        400,
+        64
       ],
-      "id": "ca5e9066-5d4a-43b8-8ee1-28465032c693",
+      "id": "d01066a3-cc44-41c6-b538-c8969e7558fb",
       "name": "Get a file",
-      "webhookId": "4b409361-2fcd-4d22-bd7d-ca387bdd6be2",
+      "webhookId": "40c1ccf0-174f-4690-90d4-780357a84a9b",
       "credentials": {
         "telegramApi": {
-          "id": "2l7D5bYLEoxzuzfB",
-          "name": "AI Eagles Demo"
+          "id": "HejMt2YBO3KE0qA6",
+          "name": "shamoonaibot"
         }
       }
     },
@@ -287,10 +270,10 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
-        64,
-        -320
+        768,
+        64
       ],
-      "id": "83cdca38-ca75-49d5-b7ca-09d782bb5b30",
+      "id": "f9667464-b5e2-48f1-84d8-cd9266ff6753",
       "name": "audio_var"
     },
     {
@@ -309,10 +292,10 @@
       "type": "@n8n/n8n-nodes-langchain.chainLlm",
       "typeVersion": 1.7,
       "position": [
-        688,
-        -160
+        1408,
+        224
       ],
-      "id": "a5d93928-3c93-400c-9997-b7a2e90c37b2",
+      "id": "6eaa3711-d77e-48f6-a19e-c7054f40b4de",
       "name": "Basic LLM Chain"
     },
     {
@@ -327,15 +310,15 @@
       "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
       "typeVersion": 1.2,
       "position": [
-        784,
-        64
+        1504,
+        448
       ],
-      "id": "275eabbd-32f9-484d-8e3b-a70e60864891",
+      "id": "dc4b8486-2246-431d-991d-4d482213e4ea",
       "name": "OpenAI Chat Model1",
       "credentials": {
         "openAiApi": {
-          "id": "Cra3RiQ7Ncl1CQkh",
-          "name": "manoj_ai_dude"
+          "id": "ASZC6u4jGf8nXpqm",
+          "name": "OpenAI account"
         }
       }
     },
@@ -349,16 +332,16 @@
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
       "position": [
-        1280,
-        -384
+        2000,
+        0
       ],
-      "id": "aea02a6f-1621-4238-add2-a3b0cb97738c",
+      "id": "c4e30759-ac8d-4f12-8103-7153cff93cff",
       "name": "Telegram1",
-      "webhookId": "ae88a711-7e11-4682-9c35-f63c63767cb3",
+      "webhookId": "1893ff18-6228-413f-aac2-7c5a6949f918",
       "credentials": {
         "telegramApi": {
-          "id": "2l7D5bYLEoxzuzfB",
-          "name": "AI Eagles Demo"
+          "id": "HejMt2YBO3KE0qA6",
+          "name": "shamoonaibot"
         }
       }
     },
@@ -371,15 +354,16 @@
       "type": "@n8n/n8n-nodes-langchain.openAi",
       "typeVersion": 1.8,
       "position": [
-        1040,
-        -160
+        1760,
+        224
       ],
-      "id": "563f9a74-798c-41a1-9a6d-16dc2b3d64ca",
+      "id": "da08df17-a95c-4311-955d-033de63e4ed9",
       "name": "TTS",
       "credentials": {
         "openAiApi": {
-          "id": "Cra3RiQ7Ncl1CQkh",
-          "name": "manoj_ai_dude"
+          "id": null,
+          "name": "",
+          "__aiGatewayManaged": true
         }
       }
     },
@@ -392,15 +376,38 @@
       "type": "@n8n/n8n-nodes-langchain.openAi",
       "typeVersion": 1.8,
       "position": [
-        -144,
-        -320
+        576,
+        64
       ],
-      "id": "97ec8bb3-d285-44a4-aa76-62ff8cb07cd1",
+      "id": "b2d66ff0-5614-4391-9c47-057455ca9e99",
       "name": "STT",
       "credentials": {
         "openAiApi": {
-          "id": "Cra3RiQ7Ncl1CQkh",
-          "name": "manoj_ai_dude"
+          "id": null,
+          "name": "",
+          "__aiGatewayManaged": true
+        }
+      }
+    },
+    {
+      "parameters": {
+        "q": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Search_Query__q_', ``, 'string') }}",
+        "location": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Location__location_', ``, 'string') }}",
+        "additionalFields": {},
+        "requestOptions": {}
+      },
+      "type": "n8n-nodes-serpapi.serpApiTool",
+      "typeVersion": 1,
+      "position": [
+        1088,
+        512
+      ],
+      "id": "a8d8c6f1-6021-4014-ad54-d1207907b70f",
+      "name": "Google search in SerpApi",
+      "credentials": {
+        "serpApi": {
+          "id": "bvSsYE1GMHXeYQsf",
+          "name": "SerpApi account"
         }
       }
     }
@@ -451,17 +458,6 @@
           {
             "node": "Telegram",
             "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "SerpAPI": {
-      "ai_tool": [
-        [
-          {
-            "node": "AI Agent",
-            "type": "ai_tool",
             "index": 0
           }
         ]
@@ -583,17 +579,30 @@
           }
         ]
       ]
+    },
+    "Google search in SerpApi": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
-  "active": true,
+  "active": false,
   "settings": {
-    "executionOrder": "v1"
+    "executionOrder": "v1",
+    "binaryMode": "separate"
   },
-  "versionId": "1a13a171-5838-41d3-8a2b-cb9ca70dce7e",
+  "versionId": "40860e77-c320-4a26-8604-80d3a2e608b8",
   "meta": {
     "templateCredsSetupCompleted": true,
-    "instanceId": "db679ddfba2bebd855c9cc0f7a1082efc502bd3da70696d5a936b05f3034c9a3"
+    "instanceId": "ec7244d4363d785a04e1bfd7b44c808b02d65334fbd2553f0e02dd9268b6894b"
   },
-  "id": "vU9PbnJ5R4ESHzxC",
+  "nodeGroups": [],
+  "id": "HIfWQf4jX07js5vd",
   "tags": []
 }
