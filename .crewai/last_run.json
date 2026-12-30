@@ -1,0 +1,9 @@
+{
+  "execution_id": "ceb173c3-e57e-4434-aa82-e3e091181e77",
+  "tier": "ephemeral",
+  "started_at": "2026-12-30T20:23:59.585+00:00",
+  "finished_at": "2026-12-30T20:24:05.706+00:00",
+  "recorded_at": "2026-12-30T20:24:07.611+00:00",
+  "amp_base_url": "https://app.crewai.com",
+  "trace_url": "https://app.crewai.com/crewai_plus/ephemeral_traces/ceb173c3-e57e-4434-aa82-e3e091181e77"
+}
