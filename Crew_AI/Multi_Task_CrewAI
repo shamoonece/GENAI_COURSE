@@ -1,0 +1,38 @@
+import os
+from dotenv import load_dotenv
+load_dotenv()
+from crewai import Agent, Task, Crew, LLM
+
+api_key = os.getenv("OPENAI_API_KEY")
+llm = LLM(
+    model="openai/gpt-4o-mini",
+    api_key=api_key
+)
+
+teacher = Agent(
+    role="School Teacher",
+    goal="Explain concepts clear and crisp",
+    backstory="You teach CBSE syllabus for students till grade 8",
+    llm=llm
+)
+
+task1 = Task(
+    description="What Newton's Third Law",
+    expected_output="Explain in 2 lines",
+    agent=teacher
+)
+
+task2=Task(
+    description="Use the explanation and add a real life example",
+    expected_output="short and simple to understand",
+    agent=teacher
+)
+
+resultCrew = Crew(
+    agents=[teacher],
+    tasks=[task1, task2],
+)
+
+result = resultCrew.kickoff()
+
+print(result)
